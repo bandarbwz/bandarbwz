@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:101010,50:181818,100:242220&height=200&section=header&text=Bandar%20K.%20Bawazir&fontSize=50&fontColor=ebe6dc&stroke=101010&strokeWidth=2&animation=fadeIn&fontAlignY=55" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=ebe6dc&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=130&lines=Software+Engineering+%E2%80%A2+Data+Science+%26+AI;1st+Place+NMKKN+AI+Hackathon+2026+(10%2C000%2B+Participants);Full-Stack+Web+Apps+%26+AI+Products" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=ebe6dc&center=true&vCenter=true&multiline=true&repeat=true&width=850&height=130&lines=Software+Engineering;Data+Science+%26+AI;Full-Stack+Web+Apps+%26+AI+Products" alt="Typing SVG"/>
 
 <a href="https://bandar-khaled.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-bandar--khaled.vercel.app-ebe6dc?style=for-the-badge&logo=vercel&logoColor=101010&labelColor=101010"/></a>
 <img src="https://komarev.com/ghpvc/?username=bandarbwz&color=ebe6dc&style=for-the-badge&label=PROFILE+VIEWS&labelColor=101010"/>
@@ -29,7 +29,6 @@ class Developer:
     name: str = "Bandar K. Bawazir"
     degree: str = "B.CS (Hons) Software Engineering — City University Malaysia"
     experience: str = "Former Business Data Analyst @ Sanad Seasons"
-    achievement: str = "1st Place — NMKKN AI Hackathon 2026 (10,000+ participants)"
     portfolio: str = "https://bandar-khaled.vercel.app"
 
     stack: list = field(default_factory=lambda: [
@@ -76,7 +75,7 @@ if __name__ == "__main__":
 
 **FinTwin — AI Cash Flow Simulation Platform**
 
-AI-powered cash flow forecasting dashboard and Google Gemini API assistant for SMEs (1st Place @ NMKKN AI Hackathon 2026).
+AI-powered cash flow forecasting dashboard and Google Gemini API assistant for SMEs.
 
 <a href="https://fintwin-lab.vercel.app"><img src="https://img.shields.io/badge/Live-fintwin--lab.vercel.app-101010?style=flat-square&logo=vercel&logoColor=ebe6dc"/></a>
 
@@ -112,13 +111,6 @@ Bilingual (AR/EN) interactive portfolio featuring 3D iPad/iPhone hero, flippable
 </td>
 </tr>
 </table>
-
-## Achievements & Honors
-
-- **1st Place Winner — NMKKN AI Hackathon 2026** (out of 10,000+ participants, Team FinTwin)
-- **Dean's List Award — City University Malaysia** (May 2025 & Sep 2025)
-- **Best Team Award (Day 1) — FIKRA Hackathon 2026** (Creativity House & YSU Malaysia)
-- **16th Place / 70 Teams — Top Coders Malaysia 2026** (E-Box & City University)
 
 ## GitHub Statistics
 
